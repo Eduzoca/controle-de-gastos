@@ -1,0 +1,38 @@
+# Visual Studio & .NET
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Database (SQLite)
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+logs/
+
+# IDEs
+.vscode/
+.idea/
+
+# Node.js / Frontend
+node_modules/
+dist/
+dist-ssr/
+coverage/
+
+# Environment Variables
+*.local
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Packages
+*.nupkg
+*.vsix
