@@ -1,0 +1,6 @@
+@ControleDeGastos.API_HostAddress = http://localhost:5249
+
+GET {{ControleDeGastos.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
